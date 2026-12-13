@@ -11,7 +11,7 @@ jobs:
     name: Build Debian and Fedora packages
     # Build against the oldest supported glibc; newer runners raise the minimum
     # runtime version even when Whisper and the C++ runtime are linked statically.
-    runs-on: ubuntu-22.04
+    runs-on: home-server
     outputs:
       version: ${{ steps.version.outputs.version }}
 
